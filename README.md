@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI-Powered Criminal Network Analysis System
+# 🕸️ AI-Powered Criminal Network Analysis System
 
 **Transforming Fragmented Crime Records into Actionable Graph Intelligence**
 
@@ -9,7 +9,11 @@
 ![FastAPI](https://img.shields.io/badge/Backend-Python%20%7C%20FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-[Overview](#-overview) • [Architecture](#-system-architecture) • [How It Works](#-how-relationship-detection-works) • [Modules](#-core-modules-18) • [Tech Stack](#-tech-stack) • [Setup](#-local-setup) • [Team](#-team)
+![Status](https://img.shields.io/badge/Status-Active%20Prototype-success?style=flat-square)
+![Data](https://img.shields.io/badge/Data-Synthetic%20Only-blue?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/Architecture-Full--Stack%20REST%20API-purple?style=flat-square)
+
+[Overview](#-overview) • [Why This Matters](#-why-this-matters) • [Architecture](#-system-architecture) • [How It Works](#-how-relationship-detection-works) • [Modules](#-core-modules-18) • [Tech Stack](#-tech-stack) • [Setup](#-local-setup) • [Team](#-team)
 
 </div>
 
@@ -22,20 +26,31 @@
 
 ## 📌 Overview
 
-Law enforcement and investigative teams routinely deal with siloed, unstructured records—FIRs, phone logs, incident reports, and location histories. Manually connecting dots across thousands of records is slow and error-prone.
+Investigators routinely work with siloed, fragmented records—FIRs, phone logs, incident reports, and location histories. Manually connecting dots across thousands of rows is slow, error-prone, and often misses hidden cross-case links.
 
-**AI-Powered Criminal Network Analysis System** is a full-stack intelligence prototype featuring a dark-themed command center designed to:
+**AI-Powered Criminal Network Analysis System** is a full-stack intelligence prototype built around a dark-themed command center designed to:
 - **Ingest & Structure:** Convert raw, fragmented datasets into clean, relational records.
 - **Extract Entities:** Identify key actors and attributes (persons, phone numbers, vehicles, organizations, locations, FIRs).
 - **Discover Hidden Links:** Automatically surface cross-case connections via shared identifiers.
 - **Visualize Intelligence:** Map relationships inside an interactive **Criminal Network Graph** and a state-wise **India Crime Map**.
-- **Assist Decisions:** Highlight suspicious clusters, crime hotspots, and influential entities for investigators.
+- **Assist Decisions:** Highlight suspicious clusters, crime hotspots, and influential entities for faster review.
+
+---
+
+## 🎯 Why This Matters
+
+| Traditional Workflow | With This System |
+| :--- | :--- |
+| Fragmented CSVs and isolated case files | Unified relational database (`crimeintel.db`) |
+| Manual cross-checking of phone numbers & locations | Automated entity linking & shared-ID detection |
+| Flat tables that hide network structure | Interactive node-edge Criminal Network Graph |
+| Slow state-wise trend comparison | Visual India Crime Map (`Low` / `Medium` / `High` risk) |
 
 ---
 
 ## 🏗️ System Architecture
 
-    RAW DATA (CSV / Structured)
+    RAW DATA (CSV / Structured Inputs)
        ↓
     DATA VALIDATION & CLEANING
        ↓
@@ -83,11 +98,12 @@ The relational database (`crimeintel.db`) organizes data across these core entit
 
 ---
 
-## 🔒 Security & Access Design
+## 🔒 Security & Ethical Design
 
 - **Authorized Ingestion:** Data uploading and record modifications are restricted to authorized investigators rather than general viewers.
 - **Auditability:** System actions are tracked via audit logs for accountability.
-- **Privacy First:** Strictly synthetic demonstration data—zero real personal information.
+- **Privacy First:** Strictly synthetic demonstration data—no real personal information.
+- **Human-in-the-Loop:** Risk scores and links are flagged strictly as investigative leads, never proof of guilt.
 
 ---
 
@@ -168,3 +184,11 @@ Open `http://localhost:5173/` in your browser.
 | **Chinthakayamada Lakshmi Shankar** | Team Member | — |
 | **Arakatavemula Tharun Kulayappa** | Team Member | — |
 | **T. Pranav** | Team Member | — |
+
+---
+
+<div align="center">
+
+**Built for clear, responsible, data-driven investigative analysis.**
+
+</div>
