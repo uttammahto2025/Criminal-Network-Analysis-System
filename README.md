@@ -1,37 +1,3 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
-=======
 <div align="center">
 
 # 🕸️ AI-Powered Criminal Network Analysis System
@@ -45,7 +11,7 @@ See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rule
 
 ![Status](https://img.shields.io/badge/Status-Active%20Prototype-success?style=flat-square)
 ![Data](https://img.shields.io/badge/Data-Synthetic%20Only-blue?style=flat-square)
-![PRs Welcome](https://img.shields.io/badge/Architecture-Full--Stack%20REST%20API-purple?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Full--Stack%20REST%20API-purple?style=flat-square)
 
 [Overview](#-overview) • [Why This Matters](#-why-this-matters) • [Architecture](#-system-architecture) • [How It Works](#-how-relationship-detection-works) • [Modules](#-core-modules-18) • [Tech Stack](#-tech-stack) • [Setup](#-local-setup) • [Team](#-team)
 
@@ -226,4 +192,3 @@ Open `http://localhost:5173/` in your browser.
 **Built for clear, responsible, data-driven investigative analysis.**
 
 </div>
->>>>>>> 1bcb4337be7ac509d8b7c3b2e365911c9b51450d
