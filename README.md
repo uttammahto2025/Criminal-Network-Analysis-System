@@ -1,37 +1,67 @@
-# Criminal-Network-Analysis-System
+<div align="center">
 
-![React](https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript%20%7C%20Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![FastAPI](https://img.shields.io/badge/Backend-Python%20%7C%20FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+# Criminal Network Analysis System
 
-An end-to-end intelligence analytics prototype designed to transform fragmented, raw crime-related records into structured entities, detect hidden cross-record relationships, and visualize interconnected criminal networks through an interactive dark-themed dashboard.
+**Transforming Fragmented Crime Records into Actionable Graph Intelligence**
 
-> **Disclaimer:** All displayed crime intelligence is synthetic prototype data. AI-generated insights are for decision-support only and do not establish guilt. A shared identifier (e.g., phone number or location) represents an investigative lead, not proof of criminal activity.
+![React](https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript%20%7C%20Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![FastAPI](https://img.shields.io/badge/Backend-Python%20%7C%20FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
----
+[Overview](#-overview) • [Architecture](#-system-architecture) • [How It Works](#-how-relationship-detection-works) • [Modules](#-core-modules-18) • [Tech Stack](#-tech-stack) • [Setup](#-local-setup)
 
-## Problem & Solution
-
-**The Problem:** Law enforcement and investigative teams often deal with siloed, unstructured records (FIRs, phone logs, location data, and incident reports), making it difficult and time-consuming to spot hidden links across cases.
-
-**The Solution:** This platform implements a structured ingestion-to-insight pipeline that validates raw data, extracts core entities (persons, phone numbers, locations, vehicles, organizations, FIRs), maps shared identifiers into an interactive relationship graph, and surfaces high-risk clusters and hotspots for faster decision-making.
+</div>
 
 ---
 
-## System Architecture & Pipeline
+> **⚠️ Ethical & Data Disclaimer:**  
+> All displayed crime intelligence is **synthetic prototype data** created strictly for demonstration purposes. AI-generated insights are **decision-support only** and do not establish guilt. A shared identifier (e.g., phone number or location) represents an **investigative lead**, not proof of criminal activity.
+
+---
+
+## 📌 Overview
+
+Law enforcement and investigative teams routinely deal with siloed, unstructured records—FIRs, phone logs, incident reports, and location histories. Manually connecting dots across thousands of records is slow and error-prone.
+
+**AI-Powered Criminal Network Analysis System** is a full-stack intelligence prototype featuring a dark-themed command center designed to:
+- **Ingest & Structure:** Convert raw, fragmented datasets into clean, relational records.
+- **Extract Entities:** Identify key actors and attributes (persons, phone numbers, vehicles, organizations, locations, FIRs).
+- **Discover Hidden Links:** Automatically surface cross-case connections via shared identifiers.
+- **Visualize Intelligence:** Map relationships inside an interactive **Criminal Network Graph** and a state-wise **India Crime Map**.
+- **Assist Decisions:** Highlight suspicious clusters, crime hotspots, and influential entities for investigators.
+
+---
+
+## 🏗️ System Architecture
 
 ```text
-RAW DATA (CSV / Structured Inputs)
-        ↓
-DATA VALIDATION & CLEANING
-        ↓
-ENTITY EXTRACTION (Persons, Phones, Locations, FIRs, Vehicles, Orgs)
-        ↓
-STRUCTURED DATABASE (SQLite)
-        ↓
-RELATIONSHIP DETECTION (Shared Identifiers & Cross-Case Links)
-        ↓
-INTERACTIVE NETWORK GRAPH & INDIA CRIME MAP
-        ↓
-AI-ASSISTED INSIGHTS & INVESTIGATION DECISION SUPPORT
+┌───────────────────────────────┐
+│   RAW DATA (CSV / Structured) │
+└───────────────┬───────────────┘
+                ▼
+┌───────────────────────────────┐
+│  DATA VALIDATION & CLEANING   │
+└───────────────┬───────────────┘
+                ▼
+┌───────────────────────────────┐
+│       ENTITY EXTRACTION       │
+│ (Persons • Phones • Locations │
+│   Vehicles • Orgs • FIRs)     │
+└───────────────┬───────────────┘
+                ▼
+┌───────────────────────────────┐
+│   STRUCTURED DATABASE (SQLite)│
+└───────────────┬───────────────┘
+                ▼
+┌───────────────────────────────┐
+│    RELATIONSHIP DETECTION     │
+│ (Shared IDs & Cross-Case Links)│
+└───────────────┬───────────────┘
+                ▼
+┌───────────────────────────────┐
+│  VISUALIZATION & AI INSIGHTS  │
+│  • Interactive Network Graph  │
+│  • India Crime Heatmap        │
+│  • Decision-Support Assistant │
+└───────────────────────────────┘
